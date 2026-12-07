@@ -42,7 +42,12 @@ flowchart TD
 
 </details>
 
+## Currently exploring
+
+- Learned sparse retrieval (SPLADE, UniCoil) compared with BM25
+- Retrieval evaluation: how unjudged documents affect nDCG
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yolcuarda/yolcuarda/main/goblin-dark.svg">
-  <img alt="A pixel goblin walking across my contribution graph, stealing the green squares into its sack" src="https://raw.githubusercontent.com/yolcuarda/yolcuarda/main/goblin.svg">
+  <img alt="A pixel goblin walking across my contribution graph, stealing the green squares and gold coins into its sack" src="https://raw.githubusercontent.com/yolcuarda/yolcuarda/main/goblin.svg">
 </picture>

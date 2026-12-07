@@ -16,6 +16,10 @@ for active in ({}, {(0, 0): 1}, {(3, 2): 4, (3, 5): 2, (52, 6): 3}):
     days = [e for e in root.iter() if e.get("class") == "day"]
     assert len(days) == 53 * 7
     assert sum(e.get("data-stolen") == "1" for e in days) == len(active)
+    coins = [e for e in root.iter() if e.get("class") == "coin"]
+    green = {(e.get("x"), e.get("y")) for e in days if e.get("data-stolen")}
+    assert coins
+    assert all((str(int(float(e.get("cx")) - 5)), str(int(float(e.get("cy")) - 5))) not in green for e in coins)
     for e in root.iter():
         if e.get("keyTimes"):
             times = [float(t) for t in e.get("keyTimes").split(";")]

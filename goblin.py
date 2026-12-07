@@ -1,6 +1,7 @@
 import json
 import math
 import os
+import random
 import sys
 import urllib.request
 
@@ -73,7 +74,9 @@ def render(payload, palette):
         for w, week in enumerate(weeks)
         for day in week["contributionDays"]
     ]
-    targets = sorted((c for c in cells if c[2]), key=lambda c: (c[0], c[1] if c[0] % 2 == 0 else -c[1]))
+    empty = [c for c in cells if not c[2]]
+    coins = random.Random(7).sample(empty, min(16, len(empty)))
+    targets = sorted([c for c in cells if c[2]] + coins, key=lambda c: (c[0], c[1] if c[0] % 2 == 0 else -c[1]))
     width, height = LEFT * 2 + len(weeks) * STEP, TOP + 7 * STEP + 8
 
     def stand(x, y):
@@ -99,6 +102,13 @@ def render(payload, palette):
             svg.append(f'{rect} data-stolen="1">{fade}</rect>')
         else:
             svg.append(f"{rect}/>")
+
+    for w, d, _ in coins:
+        vanish = animate("animate", "opacity", ["1", "0"], [0, grabbed[w, d]], duration, 'calcMode="discrete"')
+        svg.append(
+            f'<circle class="coin" cx="{LEFT + w * STEP + CELL / 2}" cy="{TOP + d * STEP + CELL / 2}" r="4" '
+            f'fill="#f5c542" stroke="#9a6b00" stroke-width="1.5">{vanish}</circle>'
+        )
 
     count = max(1, len(targets))
     sizes = [f"{0.6 + 1.2 * i / count:.3f}" for i in range(len(targets) + 1)]
