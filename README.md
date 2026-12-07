@@ -1,6 +1,6 @@
 ## Arda Yolcu
 
-3rd-year Computer Engineering student at İnönü University, aiming to become an AI engineer.
+Computer Engineering student at İnönü University, aiming to become an AI engineer.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/ardayolcu/)
 
