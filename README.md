@@ -12,7 +12,19 @@ I work on retrieval and RAG. I like measuring things before believing them: held
 
 ## Projects
 
-**[lecture-slide-search](https://github.com/yolcuarda/Lecture-Slide-Search)**: question-based search over course slides. BM25 and semantic retrieval with a cross-encoder reranker, and it can say "no answer". Hit@5 0.93 on a small held-out set of 45 questions.
+### [lecture-slide-search](https://github.com/yolcuarda/Lecture-Slide-Search)
+
+Ask a question about your course slides and get the 5 most relevant pages, plus the slide sentences that best answer it. No LLM writes the answer, so nothing is made up.
+
+- **Hybrid search + reranker:** semantic similarity and BM25 find 30 candidates, a cross-encoder re-ranks them.
+- **Knows when to stay silent:** low-scoring results are hidden or flagged.
+- **Handles Turkish typed without Turkish characters.**
+
+| Held-out test, 45 questions | Hit@1 | Hit@5 | MRR |
+|---|---|---|---|
+| Score (95% CI) | 0.73 (0.59–0.84) | 0.93 (0.82–0.98) | 0.83 (0.74–0.91) |
+
+<sub>Questions were collected from classmates and never used for tuning. The set is small, so hit rates may be optimistic.</sub>
 
 <details>
 <summary>How it works</summary>
