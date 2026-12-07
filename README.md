@@ -10,9 +10,9 @@ I work on retrieval and RAG. I like measuring things before believing them: held
   <img alt="Python, PyTorch, Java" src="https://skillicons.dev/icons?i=py,pytorch,java">
 </p>
 
-## Projects
+## 🚀 Projects
 
-### [lecture-slide-search](https://github.com/yolcuarda/Lecture-Slide-Search)
+## 🔎 [lecture-slide-search](https://github.com/yolcuarda/Lecture-Slide-Search)
 
 Ask a question about your course slides and get the 5 most relevant pages, plus the slide sentences that best answer it. No LLM writes the answer, so nothing is made up.
 
@@ -20,14 +20,14 @@ Ask a question about your course slides and get the 5 most relevant pages, plus 
 - **Knows when to stay silent:** low-scoring results are hidden or flagged.
 - **Handles Turkish typed without Turkish characters.**
 
-| Held-out test, 45 questions | Hit@1 | Hit@5 | MRR |
-|---|---|---|---|
-| Score (95% CI) | 0.73 (0.59–0.84) | 0.93 (0.82–0.98) | 0.83 (0.74–0.91) |
+### 📊 Results on 45 held-out questions
 
-<sub>Questions were collected from classmates and never used for tuning. The set is small, so hit rates may be optimistic.</sub>
+![Hit@1 0.73](https://img.shields.io/badge/Hit%401-0.73-1f6feb?style=for-the-badge) ![Hit@5 0.93](https://img.shields.io/badge/Hit%405-0.93-2ea44f?style=for-the-badge) ![MRR 0.83](https://img.shields.io/badge/MRR-0.83-8957e5?style=for-the-badge)
+
+95% CI: Hit@1 0.59–0.84, Hit@5 0.82–0.98, MRR 0.74–0.91. Questions were collected from classmates and never used for tuning. The set is small, so hit rates may be optimistic.
 
 <details>
-<summary>How it works</summary>
+<summary><h3>⚙️ How it works (click to open)</h3></summary>
 
 ```mermaid
 flowchart TD
@@ -42,7 +42,7 @@ flowchart TD
 
 </details>
 
-## Currently exploring
+## 🧭 Currently exploring
 
 - Learned sparse retrieval (SPLADE, UniCoil) compared with BM25
 - Retrieval evaluation: how unjudged documents affect nDCG
