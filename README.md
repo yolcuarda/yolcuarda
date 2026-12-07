@@ -10,9 +10,9 @@ I work on retrieval and RAG. I like measuring things before believing them: held
   <img alt="Python, PyTorch, Java" src="https://skillicons.dev/icons?i=py,pytorch,java">
 </p>
 
-## 🚀 Projects
+##  Projects
 
-## 🔎 [lecture-slide-search](https://github.com/yolcuarda/Lecture-Slide-Search)
+##  [lecture-slide-search](https://github.com/yolcuarda/Lecture-Slide-Search)
 
 Ask a question about your course slides and get the 5 most relevant pages, plus the slide sentences that best answer it. No LLM writes the answer, so nothing is made up.
 
@@ -20,7 +20,7 @@ Ask a question about your course slides and get the 5 most relevant pages, plus 
 - **Knows when to stay silent:** low-scoring results are hidden or flagged.
 - **Handles Turkish typed without Turkish characters.**
 
-### 📊 Results on 45 held-out questions
+###  Results on 45 held-out questions
 
 ![Hit@1 0.73](https://img.shields.io/badge/Hit%401-0.73-1f6feb?style=for-the-badge) ![Hit@5 0.93](https://img.shields.io/badge/Hit%405-0.93-2ea44f?style=for-the-badge) ![MRR 0.83](https://img.shields.io/badge/MRR-0.83-8957e5?style=for-the-badge)
 
@@ -42,7 +42,7 @@ flowchart TD
 
 </details>
 
-## 🧭 Currently exploring
+##  Currently exploring
 
 - Learned sparse retrieval (SPLADE, UniCoil) compared with BM25
 - Retrieval evaluation: how unjudged documents affect nDCG
