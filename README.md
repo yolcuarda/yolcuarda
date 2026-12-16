@@ -42,6 +42,20 @@ flowchart TD
 
 </details>
 
+##  [turkish-task-extraction-eval](https://github.com/yolcuarda/turkish-task-extraction-eval)
+
+Paste a free-form Turkish brain dump and get a prioritized task list. An LLM extracts the tasks; plain Python resolves deadlines and ranks them.
+
+- **Golden set:** 25 synthetic Turkish dumps with 134 hand-corrected tasks.
+- **Model comparison:** gemma3:4b and qwen2.5:7b on an 8 GB laptop GPU vs. gpt-oss-120b via API, 3 runs each.
+- **LLM judge checked against human labels** before its scores were used.
+
+###  Dates correct end to end
+
+![gpt-oss-120b 87.9%](https://img.shields.io/badge/gpt--oss--120b-87.9%25-2ea44f?style=for-the-badge) ![qwen2.5:7b 76.6%](https://img.shields.io/badge/qwen2.5%3A7b-76.6%25-1f6feb?style=for-the-badge) ![gemma3:4b 63.8%](https://img.shields.io/badge/gemma3%3A4b-63.8%25-8957e5?style=for-the-badge)
+
+One small synthetic set labeled by one person, so these numbers compare models on this task only.
+
 ##  Currently exploring
 
 - Learned sparse retrieval (SPLADE, UniCoil) compared with BM25
