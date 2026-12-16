@@ -56,6 +56,23 @@ Paste a free-form Turkish brain dump and get a prioritized task list. An LLM ext
 
 One small synthetic set labeled by one person, so these numbers compare models on this task only.
 
+<details>
+<summary><h3>⚙️ How it works (click to open)</h3></summary>
+
+```mermaid
+flowchart TD
+    D[Turkish brain dump] --> E["LLM extracts tasks<br/>JSON: title, deadline phrase, dependencies"]
+    E --> R["Python resolves deadlines<br/>'perşembe', 'haftaya' → dates"]
+    R --> K["Deterministic ranking<br/>deadline, effort, importance"]
+    K --> L[A/B/C task list]
+    L -->|on request| G[LLM step-by-step guide]
+    E -.-> M["Eval: match to golden tasks<br/>multilingual-e5, cosine ≥ 0.895"]
+    M -.-> S[Coverage, date accuracy, Kendall tau]
+    G -.-> J["LLM judge, checked against<br/>human labels (kappa)"]
+```
+
+</details>
+
 ##  Currently exploring
 
 - Learned sparse retrieval (SPLADE, UniCoil) compared with BM25
