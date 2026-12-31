@@ -14,7 +14,7 @@ I work on retrieval and RAG. I like measuring things before believing them: held
 
 ##  [lecture-slide-search](https://github.com/yolcuarda/Lecture-Slide-Search)
 
-Ask a question about your course slides and get the 5 most relevant pages, plus the slide sentences that best answer it. Answers are quoted from the slides, not generated.
+Ask a question about your course slides and get up to 5 relevant pages, plus the slide sentences that best answer it. Answers are quoted from the slides, not generated.
 
 - **Hybrid search + reranker:** semantic similarity and BM25 find 30 candidates, a cross-encoder re-ranks them.
 - **Knows when to stay silent:** low-scoring results are hidden or flagged.
